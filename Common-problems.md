@@ -29,3 +29,11 @@ Related issue: [#110](https://github.com/jnsh/arc-theme/issues/110)
 There are some applications, that are programmed to use non-standard color definitions that are only present in the elementary OS GTK theme, which results in them looking broken with other themes. This can be worked around by injecting the color definitions in your user's `~/.config/gtk-3.0/gtk.css` file, as explained [here](https://github.com/jnsh/arc-theme/issues/83#issuecomment-701823965).
 
 Related issue: [#83](https://github.com/jnsh/arc-theme/issues/83)
+
+## Titlebar buttons (close, maximize, etc.) are too small
+
+Smaller custom titlebar buttons are part of the original Arc design, and won't be changed.
+
+However, as a partial workaround, the size of the buttons can be increased for GTK based decorations by injecting updated theme CSS via your user's `~/.config/gtk-3.0/gtk.css` and/or `~/.config/gtk-4.0/gtk.css` files. See [this post](https://github.com/jnsh/arc-theme/issues/50#issuecomment-986960527) for an example.
+
+Related issue: [#50](https://github.com/jnsh/arc-theme/issues/50)
