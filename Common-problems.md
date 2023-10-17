@@ -37,3 +37,11 @@ Smaller custom titlebar buttons are part of the original Arc design, and won't b
 However, as a partial workaround, the size of the buttons can be increased for GTK based decorations by injecting updated theme CSS via your user's `~/.config/gtk-3.0/gtk.css` and/or `~/.config/gtk-4.0/gtk.css` files. See [this post](https://github.com/jnsh/arc-theme/issues/50#issuecomment-986960527) for an example.
 
 Related issue: [#50](https://github.com/jnsh/arc-theme/issues/50)
+
+## GTK4 theme not being applied to some applications
+
+Programs that use libadwaita library, which applies to most of the GNOME desktop core applications, do not support theming.
+
+You can force libadwaita applications to use a custom GTK theme using the `GTK_THEME` environment variable. However Arc-theme does not, and can not provide perfect libadwaita support, so some applications may still look broken.
+
+More information: [#201](https://github.com/jnsh/arc-theme/issues/201#issuecomment-1361797567), https://bbs.archlinux.org/viewtopic.php?pid=2030402#p2030402
